@@ -8,11 +8,36 @@ Passionate Backend Engineer focused on building scalable event-driven architectu
 
 ### Tech Stack
 
-| Backend | Databases |
-| :---: | :---: |
-| [![Backend](https://skillicons.dev/icons?i=cs,dotnet,java,spring,rabbitmq)](https://skillicons.dev)<br>`C#` • `.NET 8` • `Java 21` • `Spring Boot` • `RabbitMQ` | [![Databases](https://skillicons.dev/icons?i=postgres,redis,mongodb,elasticsearch)](https://skillicons.dev)<br>`PostgreSQL` • `Redis` • `MongoDB` • `Elasticsearch` |
-| **Cloud • DevOps** | **Tools & Build** |
-| [![Cloud • DevOps](https://skillicons.dev/icons?i=docker,kubernetes,githubactions,prometheus,linux)](https://skillicons.dev)<br>`Docker` • `Kubernetes` • `GitHub Actions` • `Prometheus` • `Linux` | [![Tools & Build](https://skillicons.dev/icons?i=git,github,maven,postman)](https://skillicons.dev)<br>`Git` • `GitHub` • `Maven` • `Postman` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Backend</h4>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,rabbitmq" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Databases</h4>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,elasticsearch" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Cloud • DevOps</h4>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,prometheus,linux" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Tools & Build</h4>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=git,github,maven,postman" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
