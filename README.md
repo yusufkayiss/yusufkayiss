@@ -57,8 +57,8 @@ Passionate Backend Engineer focused on building scalable event-driven architectu
 ### 📊 Stats
 
 <p align="left">
-  <img src="https://github-readme-stats-one-bice-82.vercel.app/api?username=yusufkayiss&show_icons=true&include_all_commits=true&hide=prs,issues,contribs&hide_rank=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="Yusuf Taha Kayış GitHub Stats" />
-  <img src="https://github-readme-stats-one-bice-82.vercel.app/api/top-langs/?username=yusufkayiss&exclude_repo=github-readme-stats-private&layout=compact&langs_count=2&hide=inno%20setup,powershell,javascript,dockerfile&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d" alt="Most Used Languages" />
+  <img src="https://github-readme-stats-one-bice-82.vercel.app/api?username=yusufkayiss&show_icons=true&include_all_commits=true&hide=stars,prs,issues,contribs&hide_rank=true&card_width=405&line_height=35&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="Yusuf Taha Kayış GitHub Stats" />
+  <img src="https://github-readme-stats-one-bice-82.vercel.app/api/top-langs/?username=yusufkayiss&exclude_repo=github-readme-stats-private&layout=compact&langs_count=2&hide=inno%20setup,powershell,javascript,dockerfile&card_width=405&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d" alt="Most Used Languages" />
 </p>
 
 ---
