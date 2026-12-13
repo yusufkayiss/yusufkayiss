@@ -41,21 +41,6 @@ Passionate Backend Engineer focused on building scalable event-driven architectu
 
 ---
 
-### 🏗️ Event-Driven Microservices Architecture
-
-```text
-[Client] ──► [api-gateway :8080] (JWT Auth • Redis Rate Limit • Circuit Breaker)
-                    │
-                    ▼
-          [ecommerce-core-api :8081] (Order & Inventory Saga Orchestrator)
-                    │
-             (RabbitMQ Broker)
-             ├──► [payment-service :8083]      (Idempotent • Transactional Outbox • Saga Rollback)
-             └──► [notification-service :8082] (Async Event Consumer • Distributed Tracing)
-```
-
----
-
 ### 🌟 Featured Architecture & Engineering Projects
 
 | Project | Description | Tech Stack | Build & Test Status |
