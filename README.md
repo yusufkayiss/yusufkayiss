@@ -8,36 +8,38 @@ Passionate Backend Engineer focused on building scalable event-driven architectu
 
 ### Tech Stack
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Backend</h4>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,rabbitmq" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Databases</h4>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,elasticsearch" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Cloud • DevOps</h4>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,prometheus,linux" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Tools & Build</h4>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=git,github,maven,postman" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="top">
+        <h4>Backend</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,rabbitmq" />
+        </a>
+      </td>
+      <td align="center" valign="top">
+        <h4>Databases</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,elasticsearch" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        <h4>Cloud • DevOps</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,prometheus,linux" />
+        </a>
+      </td>
+      <td align="center" valign="top">
+        <h4>Tools & Build</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=git,github,maven,postman" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
