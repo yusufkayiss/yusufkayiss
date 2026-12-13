@@ -2,9 +2,6 @@
 
 ### Backend Software Engineer | .NET & Java/Spring Boot Ecosystems
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/yusuftahakayis)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kayissyusuf@gmail.com)
-
 Passionate Backend Engineer focused on building scalable event-driven architectures, high-performance core engines, and secure RESTful APIs. Strong commitment to Clean Code, SOLID principles, Docker containerization, and automated CI/CD pipelines.
 
 ---
