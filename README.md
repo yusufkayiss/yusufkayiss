@@ -17,9 +17,9 @@ Backend Engineer focused on building event-driven backend systems, RESTful APIs,
       </a>
     </td>
     <td width="50%" valign="top">
-      <h4>Databases</h4>
+      <h4>Databases & ORM</h4>
       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=postgres,redis,elasticsearch" />
+        <img src="https://skillicons.dev/icons?i=postgres,redis,elasticsearch,hibernate" />
       </a>
     </td>
   </tr>
